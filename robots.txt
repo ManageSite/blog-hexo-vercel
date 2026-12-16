@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /css/
+Disallow: /font/
+
+Sitemap: https://blog-hexo-vercel.vercel.app/sitemap.xml

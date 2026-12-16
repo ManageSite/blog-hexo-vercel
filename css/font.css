@@ -1,15 +1,16 @@
-@font-face{
-    font-family: 'HarmonyOS Sans SC';
-    font-display: swap;
-    src: url('../font/HarmonyOS_SansSC_Regular.ttf') format("truetype"),
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-display: swap;
+  src: url('../font/JetBrainsMono-Regular.woff2') format('woff2');
 }
 
-@font-face{
-    font-family: 'JetBrains Mono';
-    font-display: swap;
-    src: url('../font/JetBrainsMonoNL-Regular.ttf') format("truetype"),
-         url('../font/JetBrainsMono-Regular.woff2') format("truetype");
-}
 body {
-    font-family: 'JetBrains Mono';
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+}
+
+code,
+pre,
+.highlight {
+  font-family: 'JetBrains Mono', Consolas, Monaco, 'Andale Mono', monospace;
 }
